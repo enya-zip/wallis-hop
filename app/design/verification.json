@@ -1,0 +1,31 @@
+{
+  "testedAt": "2026-11-13T12:39:05.731Z",
+  "errors": [],
+  "missing": [],
+  "first": {
+    "hops": 36,
+    "score": 6600,
+    "lives": 3
+  },
+  "loss": 0,
+  "trainingTouch": true,
+  "retrySaving": true,
+  "crossSessionBoard": true,
+  "prefs": {
+    "lang": "fr",
+    "sound": false,
+    "music": false,
+    "motion": true,
+    "contrast": false
+  },
+  "bounds": {
+    "w": 320,
+    "sw": 320,
+    "h": 568,
+    "sh": 568
+  },
+  "normalBoard": {
+    "season": "Wallis Hop · 2026",
+    "records": []
+  }
+}

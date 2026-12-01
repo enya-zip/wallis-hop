@@ -1,0 +1,23 @@
+Wallis Hop!
+Bearbeitbares Higgsfield-Spiel | 30. November 2026
+
+IM ZIELACCOUNT ÖFFNEN
+
+1. Öffne einen ChatGPT-Chat, dessen Higgsfield-Verbindung zum gewünschten Zielaccount gehört.
+2. Hänge diese einzelne Spiel-ZIP an und füge den folgenden Auftrag ein.
+
+Übernimm das Spiel aus der angehängten ZIP in meinen verbundenen Higgsfield-Account. Lege ein neues Projekt vom Typ Game mit eigener Spieladresse an. Entpacke die ZIP separat und folge der IMPORT.txt. Übernimm den vorhandenen Quellcode, die Spielregeln und die Medien. Prüfe die Spiellogik und den Build. Speichere das Spiel als bearbeitbares Projekt in meinem Account. Ich möchte es vor der Veröffentlichung selbst durchsehen.
+
+TECHNISCHE ÜBERNAHME
+
+1. Lege im Zielaccount ein Game im passenden Genre an und öffne dessen neu angelegten Projektordner. Der Projektname und die neue Subdomain sind frei wählbar.
+2. Entpacke dieses ZIP in einen separaten Arbeitsordner. Führe dort den folgenden Befehl mit der tatsächlichen HTTPS-Spieladresse des Zielprojekts aus. Der Ausgabeordner muss neu sein.
+
+   python3 uebernahme.py --ziel-url https://NEUER-SPIELNAME.higgsfield.app --ausgabe ../spiel-bereit
+
+3. Kopiere den vollständigen Inhalt von «spiel-bereit» einschliesslich der versteckten Projektdateien in die Arbeitskopie des neuen Game-Projekts. Behalte dessen eigene Git-Verknüpfung. Der Plattformdienst erzeugt die produktiven Speicherbindungen für das neue Projekt aus app/app.manifest.json.
+4. Prüfe im Ordner app die Spielregeln und den Build mit der Higgsfield-Werkzeugumgebung. Speichere den Quellstand im neuen Projekt. Zur Abnahme gehören Start, Steuerung, Grafik, Ton und gegebenenfalls die Rangliste.
+
+Die Übernahme verwendet die beiliegenden Medien, passt die alte Spieladresse an und berücksichtigt vorhandene Ersatzbilder. Die Spielregeln liegen in app/src/logic.js, die Oberfläche und lokalen Medien in app/public. Persönliche Spielstände und bestehende Einträge der Online-Rangliste gehören zum Ursprungskonto.
+
+Quellstand 22bc8be21d0573463c1cd76ed6344d6668004345

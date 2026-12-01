@@ -1,0 +1,9 @@
+id,role,type,description,size/ratio,style line ref,source
+cover,launch screen,image,blacknose sheep alpine leap,9:16,alpine-v1,authored (credit fallback)
+card,launch sharing cover,image,blacknose sheep alpine leap,3:2,alpine-v1,authored (credit fallback)
+sheep,player sprite,image,blacknose sheep red neckerchief,1:1,alpine-v1,authored (credit fallback)
+vines,world background,image,terraced vineyards Rhone valley,16:9,alpine-v1,authored (credit fallback)
+alps,world background,image,wooden chalets alpine meadow,16:9,alpine-v1,authored (credit fallback)
+glacier,world background,image,blue glacier snowy peaks,16:9,alpine-v1,authored (credit fallback)
+music,background soundtrack,audio,programmed alpine melody,8 bars,alpine-v1,authored (credit fallback)
+failure,failure feedback,audio,descending soft tone,0.5s,alpine-v1,authored (credit fallback)
