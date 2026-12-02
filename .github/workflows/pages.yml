@@ -1,0 +1,36 @@
+# Veröffentlicht das Spiel bei jedem Push automatisch auf GitHub Pages.
+# app/pages/build.mjs baut die Seite nach _site/: Weil GitHub Pages keinen Spielserver hat,
+# läuft der Spielserver (src/worker.ts + src/room.ts + src/logic.js) dort im Browser (hf-runtime.js).
+# Der Inhalt von _site wird in den Branch "gh-pages" kopiert; GitHub Pages zeigt ihn öffentlich an.
+name: Spiel veröffentlichen
+
+on:
+  push:
+    branches-ignore:
+      - gh-pages
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Seite bauen
+        run: node app/pages/build.mjs
+      - uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./_site
+          publish_branch: gh-pages
+          force_orphan: true
+          enable_jekyll: false
